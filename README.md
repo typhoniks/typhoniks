@@ -14,6 +14,19 @@ I teach car electronics, car hacking and cybersecurity, and I share free tools a
 
 Interactive versions with bench wiring and boot pin locations: **[ocsaly.com/ecu-pinouts](https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=profile&utm_campaign=ecu_pinouts&utm_content=profile_list)**
 
+### Free browser tools (no sign-up)
+
+- [UDS and OBD2 message decoder](https://ocsaly.com/tools/uds-obd2-decoder/): paste CAN frames, candump or ELM327 output; ISO-TP, PIDs, DTCs and NRCs explained byte by byte
+- [CAN bit timing calculator](https://ocsaly.com/tools/can-bit-timing-calculator/): MCP2515, STM32 bxCAN, ESP32 TWAI, SJA1000, SocketCAN
+- [How it works in 3D](https://ocsaly.com/how-it-works/): interactive 3D lessons on car systems, sensors and networks (CAN, LIN, gateways)
+- [Fault code library](https://ocsaly.com/fault-codes/): VW/Audi and generic OBD2 codes with test steps
+
+### Recent write-ups
+
+- [Decoding UDS negative responses (0x7F) in Python](https://dev.to/ocsaly/decoding-uds-negative-responses-0x7f-in-python-11jk)
+- [Reassembling ISO-TP messages from a candump log](https://dev.to/ocsaly/reassembling-iso-tp-messages-from-a-candump-log-in-plain-python-34fl)
+- [CAN bit timing explained](https://dev.to/ocsaly/can-bit-timing-explained-prescaler-tseg1-tseg2-and-sample-point-with-a-python-calculator-k9c)
+
 ### Learn with me
 
 - [Car Electronics and Car Hacking: Diagnose, Fix and Hack](https://ocsaly.com/courses/can-bus-hacking/?utm_source=github&utm_medium=profile&utm_campaign=ecu_pinouts&utm_content=profile_course)
