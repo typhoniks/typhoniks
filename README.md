@@ -1,6 +1,6 @@
-<a href="https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=profile&utm_campaign=ecu_pinouts&utm_content=profile_banner"><img src="https://ocsaly.com/wp-content/uploads/2026/11/ocsaly-ecu-pinouts-github-banner-v2.png" alt="Interactive ECU pinouts on Ocsaly" width="100%"></a>
+<a href="https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=profile&utm_campaign=ecu_pinouts&utm_content=profile_banner"><img src="./ecu-pinouts-banner.png" alt="Interactive ECU pinouts on Ocsaly" width="100%"></a>
 
-## Hi, I am Taifun, founder of [Ocsaly Academy](https://ocsaly.com/?utm_source=github&utm_medium=profile&utm_campaign=ecu_pinouts&utm_content=profile_intro)
+## Hi, I am Taifun Mamedov, founder of [Ocsaly Academy](https://ocsaly.com/?utm_source=github&utm_medium=profile&utm_campaign=ecu_pinouts&utm_content=profile_intro)
 
 I teach car electronics, car hacking and cybersecurity, and I share free tools and reference data for technicians.
 
@@ -13,6 +13,11 @@ I teach car electronics, car hacking and cybersecurity, and I share free tools a
 | [Delphi ECU Pinouts](https://github.com/typhoniks/Delphi-ECU-Pinout) (DCM, HSFI, DDCR) | 23 |
 
 Interactive versions with bench wiring and boot pin locations: **[ocsaly.com/ecu-pinouts](https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=profile&utm_campaign=ecu_pinouts&utm_content=profile_list)**
+
+### Free reference data
+
+- [CAN bus fault codes](https://github.com/typhoniks/can-bus-fault-codes): 56 codes, what they mean and what to test first
+- [UDS and OBD2 reference](https://github.com/typhoniks/uds-obd2-reference): negative response codes, services, DIDs and PIDs as CSV and JSON, with a Python decoder
 
 ### Free browser tools (no sign-up)
 
