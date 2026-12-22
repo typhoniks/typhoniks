@@ -23,6 +23,9 @@ Interactive versions with bench wiring and boot pin locations: **[ocsaly.com/ecu
 
 - [UDS and OBD2 message decoder](https://ocsaly.com/tools/uds-obd2-decoder/): paste CAN frames, candump or ELM327 output; ISO-TP, PIDs, DTCs and NRCs explained byte by byte
 - [CAN bit timing calculator](https://ocsaly.com/tools/can-bit-timing-calculator/): MCP2515, STM32 bxCAN, ESP32 TWAI, SJA1000, SocketCAN
+- [CAN log viewer](https://ocsaly.com/tools/can-log-viewer/): candump, SavvyCAN, Vector ASC and PCAN TRC logs; compare two logs and see which bits changed
+- [LIN bus calculator](https://ocsaly.com/tools/lin-bus-calculator/): protected ID, classic and enhanced checksum, frame timing, C code
+- [Wire size and voltage drop calculator](https://ocsaly.com/tools/wire-voltage-drop-calculator/) and [battery drain calculator](https://ocsaly.com/tools/battery-drain-calculator/) for 12 V car wiring
 - [How it works in 3D](https://ocsaly.com/how-it-works/): interactive 3D lessons on car systems, sensors and networks (CAN, LIN, gateways)
 - [Fault code library](https://ocsaly.com/fault-codes/): VW/Audi and generic OBD2 codes with test steps
 
